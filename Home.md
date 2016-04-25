@@ -4,7 +4,7 @@
 
 
 ## 概要
-FireBird Embedded 用　GUIツールです。  
+Firebird Embedded 用　GUIツールです。  
 類似のツールとして FlameRobin　という先達が存在します。  
 http://flamerobin.org/  
 FAManagementStudio は FlameRobin  と異なり、Windows 専用です。  
@@ -14,11 +14,18 @@ FAManagementStudio は FlameRobin  と異なり、Windows 専用です。
 * Windows 7 以降 の デスクトップ Windows OS（GUI利用可能環境）  
 なお、日本語版OSでのみ動作確認しています。
 
+#### ターゲットとしているFirebirdのバージョン
+* バージョン2.0世代  
+* ※バージョン3.0世代の対応は検討中です。  
+
 #### 関連
-FireBird そのものは下記で公開されています。  
+Firebird そのものは下記で公開されています。  
 https://github.com/FirebirdSQL/firebird  
 名前の通り、SQL Server Management Studio　をオマージュしているので、各動作や操作方法は似ているところがあります。  
 (SQLのF5キー実行、自動コミット等)
+
+#### ライセンス
+MITライセンスで公開しています。  
 
 
 ***
@@ -49,7 +56,6 @@ SQL実行結果のグリッド上で右クリックすると、コンテキス�
  * INSERT
  * UPDATE  
 
-　
 * 終了時
 終了時に、hisファイルへ接続していたDBファイルの履歴が保存されます。  
 次回利用時は、コンボボックスからこの履歴のパスを選択できるようになります。  
@@ -58,4 +64,4 @@ SQL実行結果のグリッド上で右クリックすると、コンテキス�
 
 ***
 #### 制限事項
-* FireBird Embedded　の制限事項として、共有フォルダに存在するDBファイルへのアクセスはできません。
+* Firebird Embedded　の制限事項として、共有フォルダに存在するDBファイルへのアクセスはできません。

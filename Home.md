@@ -26,7 +26,7 @@ https://github.com/FirebirdSQL/firebird
 
 ***
 #### 使い方
-* 使い方は[こちら](How To Use)をご覧ください。
+* 使い方は[How To Use](How To Use)をご覧ください。
 
 ***
 #### ライセンス

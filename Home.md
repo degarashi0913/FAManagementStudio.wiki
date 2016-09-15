@@ -16,7 +16,7 @@ FAManagementStudio は FlameRobin  と異なり、Windows 専用です。
 
 #### ターゲットとしているFirebirdのバージョン
 * バージョン2.0世代  
-* ※バージョン3.0世代の対応は対応中です。  
+* バージョン3.0世代  
 
 #### 関連
 Firebird そのものは下記で公開されています。  
